@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: spring-ai-mcp-server
+
+  ai:
+    mcp:
+      server:
+        name: mcp-server
+        version: 1.0.0
+        protocol: streamable
+
+server:
+  port: 9090

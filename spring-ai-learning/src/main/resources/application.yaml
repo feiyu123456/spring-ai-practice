@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: spring-ai-learning
+
+  ## llm相关配置
+  ai:
+    openai:
+      api-key: ${LLM_API_KEY}
+      base-url: ${LLM_URL}
+      chat:
+        model: ${LLM_MODEL}
+      embedding:
+        base-url: ${ALI_EMBEDDING_LLM_URL}
+        api-key: ${ALI_EMBEDDING_LLM_API_KEY}
+        model: text-embedding-v4
+    mcp:
+      client:
+        streamable-http:
+          connections:
+            order-server:
+              url: http://localhost:9090
+
+logging:
+  level:
+    org.springframework.ai: DEBUG
+
